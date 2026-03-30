@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Willkommen in der Welt der Kühe</title>
+    <!-- W3.CSS, animate und eigene Stylesheets einbinden -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css"/>
+    <link rel="stylesheet" href="css/custom.css"/>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/media/favicon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <!-- Modal-Aktivierung bei Seitenaufruf -->
+    <script>
+      window.onload = function () {
+        document.getElementById('popupModal').style.display = 'block';
+      };
+    </script>
+    <!-- Navigation (oben fixiert) -->
+    <nav class="w3-bar w3-padding w3-text-white">
+      <a href="/index.html" class="w3-bar-item w3-button w3-white">Startseite</a>
+      <a href="/html/rassen.html" class="w3-bar-item w3-button">Kuhrassen</a>
+      <a href="/html/haltung.html" class="w3-bar-item w3-button">Haltung & Umwelt</a>
+    </nav>
+  </head>
+  <body class="w3-landingpage w3-text-white">
+    <!-- ===================== HEADERBILD UND TITEL ===================== -->
+    <div>
+      <img
+        src="/media/cow.jpg"
+        alt="Kuh"
+        class="w3-image"
+        style="filter: brightness(80%)"/>
+      <h1 class="header-title w3-animate-right">Willkommen<br />in der Welt der Kühe</h1>
+    </div>
+    <!-- ===================== MODAL POP-UP ===================== -->
+    <div id="popupModal" class="w3-modal">
+      <div class="w3-modal-content w3-animate-top w3-card-4" style="max-width:500px">
+        <header class="w3-container w3-red">
+          <span onclick="document.getElementById('popupModal').style.display='none'" class="w3-button w3-display-topright">&times;</span>
+          <h2>⚠ Achtung! (Muuuuhhh)</h2>
+        </header>
+        <div class="w3-container w3-black">
+          <p><strong>Mit dem Besuch dieser Website stinken Sie nach Gülle.</strong></p>
+          <p>Natürlich muss diese aromatische Signatur nicht institutionalisiert werden. Mit einer simplen Spende von einem Mate per Twint an diese Telefonnummer (077 419 29 25) können Sie sich von diesem Attribut loslösen.
+            <br> Wir danken Ihnen herzlich für Ihre Zusammenarbeit.
+          </p>
+        </div>
+        <footer class="w3-container w3-red">
+          <p>Schliessen zum Fortfahren.</p>
+        </footer>
+      </div>
+    </div>
+    <!-- ===================== HAUPTBEREICH: EINLEITUNG UND VIDEO ===================== -->
+    <main class="w3-content w3-padding-64">
+      <div class="w3-row-padding w3-container w3-margin-bottom">
+        <!-- Linke Spalte: Text -->
+        <div class="w3-half w3-text-black">
+          <h2>Faszination Kuh</h2>
+          <p>
+            Kühe gehören zu den faszinierendsten Nutztieren unserer Erde. Ob auf
+            der grünen Weide, im modernen Stall oder als Symbol für ländliche
+            Idylle – sie prägen das Bild unserer Landwirtschaft.
+          </p>
+          <p>
+            Auf dieser Webseite erfährst du mehr über die Biologie, Lebensweise
+            und Bedeutung von Kühen. Tauche ein in die Welt der Wiederkäuer und
+            entdecke spannende Fakten rund um das liebe Rind.
+          </p>
+        </div>
+        <!-- Rechte Spalte: Video -->
+        <div class="w3-half">
+          <video
+            class="w3-hover-opacity"
+            style="width: 100%"
+            controls
+            preload="none">
+            <source src="/media/cow_silhouette.mp4" type="video/mp4"/>
+          </video>
+        </div>
+        <!-- Audio-Player unter den Spalten -->
+        <audio controls class="w3-margin-top">
+          <source src="/media/Kuh_Geräusch.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+
+      <!-- ===================== KARTEN-ABSCHNITT ===================== -->
+      <div class="w3-row-padding">
+        <!-- Karte 1 -->
+        <div class="w3-third w3-margin-top">
+          <div class="w3-card w3-white w3-round-large w3-margin-bottom">
+            <img
+              src="media/Weidehaltung.jpg"
+              alt="Weidehaltung"
+              class="rassen-img"
+            />
+            <div class="w3-container">
+              <h3>Weidehaltung</h3>
+              <p>
+                Bei der Weidehaltung leben Tiere draussen und können sich frei bewegen. 
+                Das ist artgerecht, fördert die Gesundheit und stärkt die Biodiversität in der Landwirtschaft.
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- Karte 2 -->
+        <div class="w3-third w3-margin-top">
+          <div class="w3-card w3-white w3-round-large w3-margin-bottom">
+            <img
+              src="/media/Holstein-Friesian.jpeg"
+              alt="Holstein-Friesian"
+              class="rassen-img"
+            />
+            <div class="w3-container">
+              <h3>Moderne Ställe</h3>
+              <p>
+                In modernen Kuhställen sorgen Belüftung, weiche Liegeflächen und automatische Fütterung für Komfort und Effizienz – ganz im Sinne des Tierwohls.
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- Karte 3 -->
+        <div class="w3-third w3-margin-top">
+          <div class="w3-card w3-white w3-round-large w3-margin-bottom">
+            <img
+              src="/media/Brown_Swiss.jpg"
+              alt="Brown Swiss"
+              class="rassen-img"
+            />
+            <div class="w3-container">
+              <h3>Nachhaltigkeit</h3>
+              <p>
+                Nachhaltige Landwirtschaft achtet auf Umwelt, Tierwohl und Ressourcen. 
+                Sie setzt auf Regionalität, erneuerbare Energien und umweltschonende Produktion.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ===================== FUSSZEILE ===================== -->
+    <footer class="w3-center w3-brown w3-padding-16">
+      <p>&copy; 2025 Linus Diezig & David Lütolf <br> Dokumentation: Linus_Diezig_David_Lütolf_mma24cL_M287.docx <br> Abgabedatum: 7. Juni 2025</p>
+    </footer>
+  </body>
+</html>
